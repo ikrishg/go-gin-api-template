@@ -17,4 +17,4 @@ Template of a `Hello World` API written in Go using the Gin framework. For use a
 
 ## Repositories made with this
 
-- [`workshop-docker-multistage-builds`](https://github.com/kkrishguptaa/workshop-docker-multistage-builds)
+- [`workshop-docker-multistage-builds`](https://github.com/ikrishg/workshop-docker-multistage-builds)
